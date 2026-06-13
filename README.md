@@ -56,20 +56,15 @@ A Python and SQL-based Store Management System designed to automate retail opera
 ## 📂 Project Structure
 
 ```text
-Smart-Store-Management-System/
-│
-├── main.py
-├── database.py
-├── inventory.py
-├── billing.py
-├── reports.py
-├── database/
-│   └── store.db
-├── screenshots/
-└── README.md
-```
+****
+******
+*
 
----
+
+*
+*
+
+
 
 ## ⚙️ Installation
 
